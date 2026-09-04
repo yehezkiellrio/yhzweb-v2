@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://yhzinsight.vercel.app/</loc></url>
 <url><loc>https://yhzinsight.vercel.app/about.html</loc></url>
+<url><loc>https://yhzinsight.vercel.app/book-notes.html</loc></url>
+<url><loc>https://yhzinsight.vercel.app/book-notes/atomic-habits.html</loc></url>
+<url><loc>https://yhzinsight.vercel.app/book-notes/the-purpose-driven-life.html</loc></url>
+<url><loc>https://yhzinsight.vercel.app/book-notes/the-things-you-can-see-only-when-you-slow-down.html</loc></url>
+<url><loc>https://yhzinsight.vercel.app/book-notes/the-subtle-art-of-not-giving-a-fck.html</loc></url>
+<url><loc>https://yhzinsight.vercel.app/book-notes/the-psychology-of-money.html</loc></url>
+<url><loc>https://yhzinsight.vercel.app/book-notes/the-book-you-wish-your-parents-had-read.html</loc></url>
+<url><loc>https://yhzinsight.vercel.app/book-notes/master-your-emotions.html</loc></url>
 <url><loc>https://yhzinsight.vercel.app/posts/becoming-whole-before-becoming-one.html</loc></url>
 <url><loc>https://yhzinsight.vercel.app/posts/before-i-became-who-i-am.html</loc></url>
 <url><loc>https://yhzinsight.vercel.app/posts/changing-the-atmosphere.html</loc></url>
@@ -15,6 +23,7 @@
 <url><loc>https://yhzinsight.vercel.app/posts/rows-to-circles.html</loc></url>
 <url><loc>https://yhzinsight.vercel.app/posts/the-second-fire.html</loc></url>
 <url><loc>https://yhzinsight.vercel.app/posts/the-wrong-connection.html</loc></url>
+<url><loc>https://yhzinsight.vercel.app/posts/the-wisdom-blueprint.html</loc></url>
 <url><loc>https://yhzinsight.vercel.app/posts/when-hurt-speaks.html</loc></url>
 <url><loc>https://yhzinsight.vercel.app/posts/when-staying-alive-is-the-victory.html</loc></url>
 <url><loc>https://yhzinsight.vercel.app/posts/who-im-becoming.html</loc></url>

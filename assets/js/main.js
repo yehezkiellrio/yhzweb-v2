@@ -26,11 +26,44 @@
     postCards = document.querySelectorAll('.post-card');
 
     initStickyHeader();
+    initNavDropdown();
     initSearch();
     initTopicFilter();
     initAnimations();
     initKeyboard();
     updateURLFromFilter();
+  }
+
+  /* ── Navigation dropdown ───────────────────────────────── */
+  function initNavDropdown() {
+    const items = document.querySelectorAll('.nav-item-dropdown');
+    if (!items.length) return;
+
+    const closeAll = () => {
+      items.forEach(item => {
+        item.classList.remove('open');
+        item.querySelector('.nav-dropdown-toggle')?.setAttribute('aria-expanded', 'false');
+      });
+    };
+
+    items.forEach(item => {
+      const toggle = item.querySelector('.nav-dropdown-toggle');
+      if (!toggle) return;
+      toggle.addEventListener('click', (event) => {
+        event.stopPropagation();
+        const willOpen = !item.classList.contains('open');
+        closeAll();
+        item.classList.toggle('open', willOpen);
+        toggle.setAttribute('aria-expanded', String(willOpen));
+      });
+    });
+
+    document.addEventListener('click', (event) => {
+      if (!event.target.closest('.nav-item-dropdown')) closeAll();
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') closeAll();
+    });
   }
 
   /* ── Sticky Header ──────────────────────────────────────── */

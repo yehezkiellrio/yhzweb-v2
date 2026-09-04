@@ -1,6 +1,6 @@
 /**
  * Yehezkiel's Insight — Enhancements v3.0
- * Dark mode, back-to-top, reading progress, newsletter, load more
+ * Dark mode, back-to-top, reading progress, and load more
  */
 (function () {
   'use strict';
@@ -81,43 +81,6 @@
     });
   }
 
-  /* ── Newsletter Subscribe ───────────────────────────────── */
-  function initNewsletter() {
-    const subscribeBtn = document.getElementById('subscribeBtn');
-    const emailInput = document.getElementById('emailInput');
-    if (!subscribeBtn || !emailInput) return;
-
-    subscribeBtn.addEventListener('click', () => {
-      const email = emailInput.value.trim();
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        showToast('Please enter a valid email address.', '#E74C3C');
-        return;
-      }
-      subscribeBtn.textContent = 'Subscribing...';
-      subscribeBtn.disabled = true;
-      setTimeout(() => {
-        showToast('🙏 Thank you! You\'re now subscribed.', '#1A6B6B');
-        emailInput.value = '';
-        subscribeBtn.textContent = 'Subscribe →';
-        subscribeBtn.disabled = false;
-      }, 1500);
-    });
-
-    emailInput.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter') subscribeBtn.click();
-    });
-  }
-
-  /* ── Toast Notification ─────────────────────────────────── */
-  function showToast(msg, bg) {
-    const el = document.createElement('div');
-    el.className = 'user-message';
-    el.style.background = bg || '#1A6B6B';
-    el.textContent = msg;
-    document.body.appendChild(el);
-    setTimeout(() => { el.style.opacity = '0'; el.style.transform = 'translateX(110%)'; el.style.transition = 'all 0.3s ease'; setTimeout(() => el.remove(), 400); }, 4000);
-  }
-
   /* ── URL-based category filtering ──────────────────────── */
   function initURLFilter() {
     const params = new URLSearchParams(window.location.search);
@@ -141,7 +104,6 @@
     initBackToTop();
     initReadingProgress();
     initLoadMore();
-    initNewsletter();
     setTimeout(initURLFilter, 100);
   }
 

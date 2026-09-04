@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap"
     rel="stylesheet" />
 
   <link rel="stylesheet" href="../assets/css/main.css" />
@@ -128,7 +128,7 @@
     }
 
     .post-title {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Cormorant Garamond', Georgia, serif;
       font-weight: 700;
       font-size: clamp(2.1rem, 3.6vw, 3.2rem);
       line-height: 1.1;
@@ -328,7 +328,7 @@
 
     /* Section headings */
     .post-h2 {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Cormorant Garamond', Georgia, serif;
       font-weight: 700;
       font-size: 1.38rem;
       line-height: 1.25;
@@ -439,7 +439,7 @@
       position: absolute;
       top: -8px;
       left: 12px;
-      font-family: 'Playfair Display', serif;
+      font-family: 'Cormorant Garamond', Georgia, serif;
       font-size: 3.6rem;
       color: rgba(168, 85, 247, 0.20);
       line-height: 1;
@@ -492,7 +492,7 @@
     }
 
     .verse-box p {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Cormorant Garamond', Georgia, serif;
       font-style: italic;
       font-size: 1.06rem !important;
       line-height: 1.75 !important;
@@ -500,7 +500,7 @@
     }
 
     .verse-ref {
-      font-family: 'Inter', sans-serif !important;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif !important;
       font-size: 0.78rem !important;
       font-style: normal !important;
       font-weight: 600 !important;
@@ -683,7 +683,7 @@
     }
 
     .closing-note p {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Cormorant Garamond', Georgia, serif;
       font-style: italic;
       font-size: 1.08rem !important;
       line-height: 1.85 !important;
@@ -759,7 +759,7 @@
 
     /* "ON THIS PAGE" heading — Playfair serif, bold, dark */
     .toc-title {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Cormorant Garamond', Georgia, serif;
       font-size: 0.95rem;
       font-weight: 700;
       letter-spacing: 0.08em;
@@ -852,6 +852,7 @@
   <meta property="og:image:height" content="420" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://yhzinsight.vercel.app/assets/images/becoming-whole-before-becoming-one-thumb.jpg" />
+  <link rel="canonical" href="https://yhzinsight.vercel.app/posts/becoming-whole-before-becoming-one.html" />
 </head>
 
 <body class="post-page">
@@ -863,18 +864,19 @@
     <div class="container">
       <div class="header-content">
         <div class="logo">
-          <h1><a href="../index.html">Yehezkiel's Insight</a></h1>
+          <p class="site-name"><a href="../index.html">Yehezkiel's Insight</a></p>
           <p class="tagline">Walking with Faith, Living with Purpose</p>
         </div>
-        <nav class="nav">
+        <nav class="nav" aria-label="Primary navigation">
           <ul class="nav-list">
-            <li><a href="../index.html" class="nav-link">Home</a></li>
-            <li><a href="../about.html" class="nav-link">About</a></li>
-
-          </ul>
-        </nav>
-        <button id="darkModeToggle" class="dark-mode-toggle" type="button" aria-label="Toggle dark mode"><span
-            class="dm-icon">🌙</span><span class="dm-label">Dark Mode</span></button>
+            <li><a class="nav-link" href="../index.html">Home</a></li>
+            <li><a class="nav-link" href="../about.html">About</a></li>
+            <li class="nav-item-dropdown"><button class="nav-link nav-dropdown-toggle active" type="button" aria-expanded="false">Posts <span class="nav-chevron" aria-hidden="true">▾</span></button><ul class="nav-dropdown">
+              <li><a class="nav-dropdown-all" href="../index.html#latest">All Posts</a></li>
+              <li><a href="../index.html?category=Faith#latest">Faith</a></li><li><a href="../index.html?category=Growth#latest">Growth</a></li><li><a href="../index.html?category=Relationships#latest">Relationships</a></li><li><a href="../index.html?category=Mental%20Health#latest">Mental Health</a></li><li><a href="../index.html?category=Purpose#latest">Purpose</a></li>
+            </ul></li>
+            <li><a class="nav-link" href="../book-notes.html">Book Notes</a></li>
+          </ul><button id="darkModeToggle" class="dark-mode-toggle" type="button" aria-label="Toggle dark mode"><span class="dm-icon">🌙</span><span class="dm-label">Dark Mode</span></button></nav>
       </div>
     </div>
   </header>

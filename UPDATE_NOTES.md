@@ -33,3 +33,17 @@
 - Replaced `posts/before-i-became-who-i-am.html` with the latest upgraded Part I manuscript.
 - Expanded childhood/bullying, indigo-to-schizoaffective identity arc, audible voices, doubt/faith rediscovery, grace, and the new circular ending.
 - Updated Part I table of contents and reading time to 54 minutes.
+
+## 04 Sep 2026 — Book Notes editorial pillar
+
+- Added a dedicated `book-notes.html` landing page and seven complete Book Notes.
+- Built a cover-led visual identity that stays within the cream, teal, and gold design system.
+- Added the central theme and reflection question for each book.
+- Added “From My Reading Notes” to the homepage with the three latest notes.
+- Added Book Notes to the primary navigation while keeping it separate from regular categories.
+- Published *The Wisdom Blueprint* as a regular Growth post, not a Book Note.
+- Rewrote the About page around YHZ's actual positioning and bilingual voice.
+- Replaced the non-functional newsletter promise with honest Instagram and reading CTAs.
+- Unified navigation and typography across legacy articles; repaired internal links and metadata.
+- Improved mobile content order, gold-label contrast, heading structure, and crisis-support wording.
+- Updated the sitemap for every new public page.

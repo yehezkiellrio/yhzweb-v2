@@ -24,11 +24,15 @@
 .article-body > p:first-child { font-size:1.12rem; color:var(--text); }
 .article-h2 { scroll-margin-top:100px; position:relative; margin:3.3rem 0 1.1rem; padding-top:.6rem; font-size:clamp(1.7rem,3vw,2.25rem); }
 .article-h2::before { content:''; display:block; width:44px; height:3px; border-radius:999px; margin-bottom:.8rem; background:linear-gradient(90deg,var(--article-accent),var(--article-accent-2)); }
+.article-h3 { scroll-margin-top:100px; margin:2.15rem 0 .75rem; font-size:clamp(1.3rem,2.3vw,1.7rem); }
+.article-body > ul, .article-body > ol { margin:0 0 1.35rem 1.35rem; }
+.article-body > ul li, .article-body > ol li { margin:.42rem 0; padding-left:.28rem; line-height:1.78; }
 .article-emphasis { margin:1.7rem 0!important; padding:1.15rem 1.25rem; border-radius:14px; border-left:3px solid var(--article-accent); background:var(--article-soft); font-family:var(--font-display); font-size:1.22rem!important; line-height:1.55!important; }
 .article-whisper { color:var(--text-muted); font-family:var(--font-display); font-style:italic; font-size:1.18rem!important; }
 .article-quote { margin:1.8rem 0; padding:1.3rem 1.45rem; border-radius:16px; border:1px solid color-mix(in srgb,var(--article-accent) 22%,var(--border)); background:color-mix(in srgb,var(--article-accent) 6%,var(--bg-card)); }
 .article-quote p { margin:0; font-family:var(--font-display); font-style:italic; font-size:1.1rem; line-height:1.72; }
 .article-note { margin:0 0 1.3rem; padding:1rem 1.1rem; border-radius:14px; border:1px solid color-mix(in srgb,var(--gold) 30%,var(--border)); background:rgba(184,137,42,.07); color:var(--text-muted); font-size:.88rem; line-height:1.7; }
+.side-note-copy { color:var(--text-muted); font-size:.86rem; line-height:1.65; margin:0 0 .9rem; }
 .article-side { position:sticky; top:92px; display:grid; gap:1rem; }
 .article-side-card { border:1px solid var(--border); border-radius:18px; padding:1.15rem; background:var(--bg-card); box-shadow:var(--shadow-xs); }
 .article-side-title { font-family:var(--font-body); font-size:.72rem; letter-spacing:.12em; text-transform:uppercase; color:var(--text-muted); margin-bottom:.8rem; }
